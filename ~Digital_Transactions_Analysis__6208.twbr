@@ -1,0 +1,1108 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0912.2314                               -->
+<workbook original-version='18.1' source-build='2025.2.3 (20252.25.0912.2314)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='upi_transactions_2024' inline='true' name='federated.1l83pz800l9xkv16kdvz91w5a7kg' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='upi_transactions_2024' name='textscan.1ej6csq0vpj7f518dyw6h1vlo11e'>
+            <connection class='textscan' directory='C:/Users/nandi/Downloads' filename='upi_transactions_2024.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1ej6csq0vpj7f518dyw6h1vlo11e' name='upi_transactions_2024.csv' table='[upi_transactions_2024#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='transaction id' ordinal='0' />
+            <column datatype='datetime' name='timestamp' ordinal='1' />
+            <column datatype='string' name='transaction type' ordinal='2' />
+            <column datatype='string' name='merchant_category' ordinal='3' />
+            <column datatype='integer' name='amount (INR)' ordinal='4' />
+            <column datatype='string' name='transaction_status' ordinal='5' />
+            <column datatype='string' name='sender_age_group' ordinal='6' />
+            <column datatype='string' name='receiver_age_group' ordinal='7' />
+            <column datatype='string' name='sender_state' ordinal='8' />
+            <column datatype='string' name='sender_bank' ordinal='9' />
+            <column datatype='string' name='receiver_bank' ordinal='10' />
+            <column datatype='string' name='device_type' ordinal='11' />
+            <column datatype='string' name='network_type' ordinal='12' />
+            <column datatype='integer' name='fraud_flag' ordinal='13' />
+            <column datatype='integer' name='hour_of_day' ordinal='14' />
+            <column datatype='string' name='day_of_week' ordinal='15' />
+            <column datatype='integer' name='is_weekend' ordinal='16' />
+            <column datatype='date' name='Date_of_Transactions ' ordinal='17' />
+            <column datatype='datetime' name='Time_of_Transactions' ordinal='18' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transaction id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[transaction id]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>transaction id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>timestamp</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[timestamp]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>timestamp</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transaction type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[transaction type]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>transaction type</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>merchant_category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[merchant_category]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>merchant_category</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount (INR)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[amount (INR)]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>amount (INR)</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transaction_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[transaction_status]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>transaction_status</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sender_age_group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sender_age_group]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>sender_age_group</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receiver_age_group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[receiver_age_group]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>receiver_age_group</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sender_state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sender_state]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>sender_state</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sender_bank</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sender_bank]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>sender_bank</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receiver_bank</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[receiver_bank]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>receiver_bank</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>device_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[device_type]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>device_type</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>network_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[network_type]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>network_type</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_flag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fraud_flag]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>fraud_flag</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hour_of_day</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hour_of_day]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>hour_of_day</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>day_of_week</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[day_of_week]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>day_of_week</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_weekend</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_weekend]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>is_weekend</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date_of_Transactions </remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date_of_Transactions ]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>Date_of_Transactions </remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time_of_Transactions</remote-name>
+            <remote-type>134</remote-type>
+            <local-name>[Time_of_Transactions]</local-name>
+            <parent-name>[upi_transactions_2024.csv]</parent-name>
+            <remote-alias>Time_of_Transactions</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Hour</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Month-Year' datatype='date' datatype-customized='true' name='[Calculation_903253264268603392]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='DATE(DATETRUNC(&apos;month&apos;, [Date_of_Transactions ]))' />
+      </column>
+      <column caption='Transaction Flag' datatype='string' name='[Calculation_903253264269103105]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [transaction type] = &apos;P2P&apos; THEN &apos;Peer-to-Peer&apos;&#13;&#10;ELSEIF [transaction type] = &apos;P2M&apos; THEN &apos;Peer-to-Merchant&apos;&#13;&#10;ELSE [transaction type] END' />
+      </column>
+      <column caption='Date' datatype='date' name='[Date_of_Transactions ]' role='dimension' type='ordinal' />
+      <column aggregation='Hour' caption='Time of Transactions' datatype='datetime' name='[Time_of_Transactions]' role='dimension' type='ordinal' />
+      <column caption='upi_transactions_2024.csv' datatype='table' name='[__tableau_internal_object_id__].[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]' role='measure' type='quantitative' />
+      <column aggregation='None' datatype='integer' name='[amount (INR) (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='2' formula='[amount (INR)]' peg='0' size='693' />
+      </column>
+      <column datatype='integer' name='[amount (INR)]' role='measure' type='quantitative' />
+      <column caption='Day Of Week' datatype='string' name='[day_of_week]' role='dimension' type='nominal' />
+      <column caption='Device Type' datatype='string' name='[device_type]' role='dimension' type='nominal' />
+      <column caption='Fraud Flag' datatype='integer' name='[fraud_flag]' role='measure' type='quantitative' />
+      <column caption='Hour Of Day' datatype='integer' name='[hour_of_day]' role='dimension' type='quantitative' />
+      <column caption='Is Weekend' datatype='integer' name='[is_weekend]' role='measure' type='quantitative' />
+      <column caption='Merchant Category' datatype='string' name='[merchant_category]' role='dimension' type='nominal' />
+      <column caption='Network Type' datatype='string' name='[network_type]' role='dimension' type='nominal' />
+      <column caption='Receiver Age Group' datatype='string' name='[receiver_age_group]' role='dimension' type='nominal' />
+      <column caption='Receiver Bank' datatype='string' name='[receiver_bank]' role='dimension' type='nominal' />
+      <column caption='Sender Age Group' datatype='string' name='[sender_age_group]' role='dimension' type='nominal' />
+      <column caption='Sender Bank' datatype='string' name='[sender_bank]' role='dimension' type='nominal' />
+      <column caption='Sender State' datatype='string' name='[sender_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Timestamp' datatype='datetime' name='[timestamp]' role='dimension' type='ordinal' />
+      <column caption='Transaction Id' datatype='string' name='[transaction id]' role='dimension' type='nominal' />
+      <column caption='Transaction Type' datatype='string' name='[transaction type]' role='dimension' type='nominal' />
+      <column caption='Transaction Status' datatype='string' name='[transaction_status]' role='dimension' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1qjgyps0m0jxu31ac9lt81mxwz0m.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='10/14/2025 03:39:50 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>transaction id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[transaction id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>transaction id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>250000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>timestamp</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[timestamp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>timestamp</remote-alias>
+              <ordinal>1</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>228448</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>transaction type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[transaction type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>transaction type</remote-alias>
+              <ordinal>2</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>merchant_category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[merchant_category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>merchant_category</remote-alias>
+              <ordinal>3</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>amount (INR)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[amount (INR)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>amount (INR)</remote-alias>
+              <ordinal>4</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14715</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>transaction_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[transaction_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>transaction_status</remote-alias>
+              <ordinal>5</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sender_age_group</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sender_age_group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sender_age_group</remote-alias>
+              <ordinal>6</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>receiver_age_group</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[receiver_age_group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>receiver_age_group</remote-alias>
+              <ordinal>7</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sender_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sender_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sender_state</remote-alias>
+              <ordinal>8</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sender_bank</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sender_bank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sender_bank</remote-alias>
+              <ordinal>9</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>receiver_bank</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[receiver_bank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>receiver_bank</remote-alias>
+              <ordinal>10</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>device_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[device_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>device_type</remote-alias>
+              <ordinal>11</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>network_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[network_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>network_type</remote-alias>
+              <ordinal>12</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fraud_flag</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[fraud_flag]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fraud_flag</remote-alias>
+              <ordinal>13</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hour_of_day</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[hour_of_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hour_of_day</remote-alias>
+              <ordinal>14</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>day_of_week</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[day_of_week]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>day_of_week</remote-alias>
+              <ordinal>15</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_weekend</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_weekend]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_weekend</remote-alias>
+              <ordinal>16</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date_of_Transactions </remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date_of_Transactions ]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date_of_Transactions </remote-alias>
+              <ordinal>17</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>752</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Time_of_Transactions</remote-name>
+              <remote-type>134</remote-type>
+              <local-name>[Time_of_Transactions]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time_of_Transactions</remote-alias>
+              <ordinal>18</ordinal>
+              <family>upi_transactions_2024.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Hour</aggregation>
+              <approx-count>112082</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='upi_transactions_2024.csv' id='upi_transactions_2024.csv_FBC7AFCC9A5544519DC393B710AEEDEC'>
+            <properties context=''>
+              <relation connection='textscan.1ej6csq0vpj7f518dyw6h1vlo11e' name='upi_transactions_2024.csv' table='[upi_transactions_2024#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='transaction id' ordinal='0' />
+                  <column datatype='datetime' name='timestamp' ordinal='1' />
+                  <column datatype='string' name='transaction type' ordinal='2' />
+                  <column datatype='string' name='merchant_category' ordinal='3' />
+                  <column datatype='integer' name='amount (INR)' ordinal='4' />
+                  <column datatype='string' name='transaction_status' ordinal='5' />
+                  <column datatype='string' name='sender_age_group' ordinal='6' />
+                  <column datatype='string' name='receiver_age_group' ordinal='7' />
+                  <column datatype='string' name='sender_state' ordinal='8' />
+                  <column datatype='string' name='sender_bank' ordinal='9' />
+                  <column datatype='string' name='receiver_bank' ordinal='10' />
+                  <column datatype='string' name='device_type' ordinal='11' />
+                  <column datatype='string' name='network_type' ordinal='12' />
+                  <column datatype='integer' name='fraud_flag' ordinal='13' />
+                  <column datatype='integer' name='hour_of_day' ordinal='14' />
+                  <column datatype='string' name='day_of_week' ordinal='15' />
+                  <column datatype='integer' name='is_weekend' ordinal='16' />
+                  <column datatype='date' name='Date_of_Transactions ' ordinal='17' />
+                  <column datatype='datetime' name='Time_of_Transactions' ordinal='18' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Top Merchants'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='upi_transactions_2024' name='federated.1l83pz800l9xkv16kdvz91w5a7kg' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l83pz800l9xkv16kdvz91w5a7kg'>
+            <column datatype='integer' name='[amount (INR)]' role='measure' type='quantitative' />
+            <column caption='Merchant Category' datatype='string' name='[merchant_category]' role='dimension' type='nominal' />
+            <column-instance column='[merchant_category]' derivation='None' name='[none:merchant_category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[amount (INR)]' derivation='Sum' name='[sum:amount (INR):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1l83pz800l9xkv16kdvz91w5a7kg].[none:merchant_category:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1l83pz800l9xkv16kdvz91w5a7kg].[sum:amount (INR):qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1l83pz800l9xkv16kdvz91w5a7kg].[sum:amount (INR):qk]' field-type='quantitative' max='80435277' min='119953' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[none:merchant_category:nk]</rows>
+        <cols>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[sum:amount (INR):qk]</cols>
+      </table>
+      <simple-id uuid='{D43568E7-DCD7-4C02-A023-50B3C572603C}' />
+    </worksheet>
+    <worksheet name='Transaction Distribution'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='upi_transactions_2024' name='federated.1l83pz800l9xkv16kdvz91w5a7kg' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l83pz800l9xkv16kdvz91w5a7kg'>
+            <column aggregation='None' datatype='integer' name='[amount (INR) (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='2' formula='[amount (INR)]' peg='0' size='693' />
+            </column>
+            <column datatype='integer' name='[amount (INR)]' role='measure' type='quantitative' />
+            <column-instance column='[amount (INR)]' derivation='Count' name='[cnt:amount (INR):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[amount (INR) (bin)]' derivation='None' name='[none:amount (INR) (bin):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1l83pz800l9xkv16kdvz91w5a7kg].[none:amount (INR) (bin):qk]' field-type='quantitative' max='54855.0' min='-4245.0' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.1l83pz800l9xkv16kdvz91w5a7kg].[cnt:amount (INR):qk]' field-type='quantitative' max='177645' min='-7255' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='border-style' scope='cols' value='solid' />
+            <format attr='border-color' scope='cols' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing custom-mark-size-in-axis-units='1.0' mark-alignment='mark-alignment-left' mark-sizing-setting='marks-scaling-on' use-custom-mark-size='false' />
+          </pane>
+        </panes>
+        <rows>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[cnt:amount (INR):qk]</rows>
+        <cols>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[none:amount (INR) (bin):qk]</cols>
+        <show-full-range>
+          <column>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[amount (INR) (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{9B2DD8D3-B57B-4500-84CF-BEF299904A8C}' />
+    </worksheet>
+    <worksheet name='Transaction Trend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='upi_transactions_2024' name='federated.1l83pz800l9xkv16kdvz91w5a7kg' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l83pz800l9xkv16kdvz91w5a7kg'>
+            <column caption='Month-Year' datatype='date' datatype-customized='true' name='[Calculation_903253264268603392]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATE(DATETRUNC(&apos;month&apos;, [Date_of_Transactions ]))' />
+            </column>
+            <column caption='Date' datatype='date' name='[Date_of_Transactions ]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[amount (INR)]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_903253264268603392]' derivation='Month' name='[mn:Calculation_903253264268603392:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_903253264268603392]' derivation='Quarter' name='[qr:Calculation_903253264268603392:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[amount (INR)]' derivation='Sum' name='[sum:amount (INR):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_903253264268603392]' derivation='Year' name='[yr:Calculation_903253264268603392:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-style' data-class='total' value='solid' />
+            <format attr='border-width' data-class='total' value='2' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[sum:amount (INR):qk]</rows>
+        <cols>([federated.1l83pz800l9xkv16kdvz91w5a7kg].[yr:Calculation_903253264268603392:ok] / ([federated.1l83pz800l9xkv16kdvz91w5a7kg].[qr:Calculation_903253264268603392:ok] / [federated.1l83pz800l9xkv16kdvz91w5a7kg].[mn:Calculation_903253264268603392:ok]))</cols>
+      </table>
+      <simple-id uuid='{AB7602F4-92E7-4C17-AEC0-FC6F11409B12}' />
+    </worksheet>
+    <worksheet name='Transaction Type Breakdown'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='upi_transactions_2024' name='federated.1l83pz800l9xkv16kdvz91w5a7kg' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1l83pz800l9xkv16kdvz91w5a7kg'>
+            <column datatype='integer' name='[amount (INR)]' role='measure' type='quantitative' />
+            <column-instance column='[transaction type]' derivation='None' name='[none:transaction type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[amount (INR)]' derivation='Sum' name='[sum:amount (INR):qk]' pivot='key' type='quantitative' />
+            <column caption='Transaction Type' datatype='string' name='[transaction type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[sum:amount (INR):qk]</rows>
+        <cols>[federated.1l83pz800l9xkv16kdvz91w5a7kg].[none:transaction type:nk]</cols>
+      </table>
+      <simple-id uuid='{FA248F28-AB73-4952-A40F-FD66CDEBB046}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Digital Transactions Analysis Dashboard (2024)'>
+      <style />
+      <size maxheight='850' maxwidth='1400' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98004' id='11' param='vert' type-v2='layout-flow' w='98858' x='571' y='998'>
+            <zone h='6235' id='12' type-v2='title' w='98858' x='571' y='998'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91769' id='3' param='vert' type-v2='layout-flow' w='98858' x='571' y='7233'>
+              <zone h='39338' id='5' name='Transaction Trend' w='98858' x='571' y='7233'>
+                <layout-cache minheight='236' type-h='scalable' type-w='fixed' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='52431' id='6' param='horz' type-v2='layout-flow' w='98858' x='571' y='46571'>
+                <zone h='52431' id='7' name='Transaction Type Breakdown' w='23073' x='571' y='46571'>
+                  <layout-cache cell-count-w='4' minheight='306' non-cell-size-w='83' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='52431' id='9' name='Transaction Distribution' w='36464' x='23644' y='46571'>
+                  <layout-cache minheight='214' minwidth='180' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='52431' id='8' name='Top Merchants' w='39321' x='60108' y='46571'>
+                  <layout-cache fixed-size-h='333' minwidth='220' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='16' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98004' id='15' param='vert' type-v2='layout-flow' w='98858' x='571' y='998'>
+                <zone h='6235' id='12' type-v2='title' w='98858' x='571' y='998'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39338' id='5' is-fixed='true' name='Transaction Trend' w='98858' x='571' y='7233'>
+                  <layout-cache minheight='236' type-h='scalable' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='52431' id='7' is-fixed='true' name='Transaction Type Breakdown' w='23073' x='571' y='46571'>
+                  <layout-cache cell-count-w='4' minheight='306' non-cell-size-w='83' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='52431' id='9' is-fixed='true' name='Transaction Distribution' w='36464' x='23644' y='46571'>
+                  <layout-cache minheight='214' minwidth='180' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='52431' id='8' is-fixed='true' name='Top Merchants' w='39321' x='60108' y='46571'>
+                  <layout-cache fixed-size-h='333' minwidth='220' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{7769B9A7-B9F9-4AE3-A36C-2A17FD2A66B3}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='Transaction Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{EC54EC35-44D8-4CB5-8B36-938BD6B98BD0}' />
+    </window>
+    <window class='worksheet' name='Transaction Type Breakdown'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{6D24DF1B-2C27-4493-B561-EB8A8141FA2C}' />
+    </window>
+    <window class='worksheet' name='Top Merchants'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9C8E3F78-AED9-4337-BFF3-73C79589D974}' />
+    </window>
+    <window class='worksheet' name='Transaction Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7C713C97-73DB-41E1-9691-60859114263D}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Digital Transactions Analysis Dashboard (2024)'>
+      <viewpoints>
+        <viewpoint name='Top Merchants' />
+        <viewpoint name='Transaction Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Transaction Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Transaction Type Breakdown'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{62FC9F90-7942-4D88-AD73-E32AEDF0A3D6}' />
+    </window>
+  </windows>
+</workbook>
